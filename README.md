@@ -1,7 +1,9 @@
-# Homebrew tap
+# Homebrew tap (no longer used)
 
-Homebrew formulas by [wafieabiyya](https://github.com/wafieabiyya).
+sapu is not distributed through Homebrew anymore. Install it from your terminal instead:
 
-| Formula | Install |
-|---|---|
-| [sapu](https://github.com/wafieabiyya/sapu), a macOS disk cleaner for developers | `brew install wafieabiyya/tap/sapu` |
+```bash
+curl -fsSL https://raw.githubusercontent.com/wafieabiyya/sapu/main/install.sh | sh
+```
+
+See [wafieabiyya/sapu](https://github.com/wafieabiyya/sapu).
